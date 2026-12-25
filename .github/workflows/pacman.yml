@@ -1,4 +1,4 @@
-name: Generate Arcade Contribution Graphs
+name: Generate Galaga Contribution Graph
 
 on:
   schedule:
@@ -19,35 +19,11 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Generate arcade contribution graphs
+      - name: Generate Galaga contribution graph
         uses: abozanona/pacman-contribution-graph@main
         with:
           github_user_name: ${{ github.repository_owner }}
-          games: "pacman,breakout,galaga,tetris"
-
-      - name: Create purple/pink softened-maze Pac-Man preview
-        run: |
-          python3 - << 'EOF'
-          import re, pathlib
-          src = pathlib.Path("dist/pacman-contribution-graph-dark.svg")
-          if src.exists():
-              svg = src.read_text(encoding="utf-8")
-              replacements = {
-                  "#0e4429": "#3b0764",
-                  "#006d32": "#7e22ce",
-                  "#26a641": "#c026d3",
-                  "#39d353": "#f472b6",
-                  "#1e3a8a": "#2e1065",
-                  "#2563eb": "#3b0764",
-                  "#3b82f6": "#4c1d95",
-                  "#1d4ed8": "#3b0764",
-                  "#0000ff": "#3b0764",
-                  "#2121de": "#3b0764",
-              }
-              for old, new in replacements.items():
-                  svg = re.sub(re.escape(old), new, svg, flags=re.IGNORECASE)
-              pathlib.Path("dist/pacman-purple-dark.svg").write_text(svg, encoding="utf-8")
-          EOF
+          games: "galaga"
 
       - name: Push SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4
