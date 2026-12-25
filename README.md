@@ -92,5 +92,9 @@ Estudiante de **Ingeniería en Informática Empresarial** en la **Universidad de
 </p>
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:EC4899,50:9333EA,100:2E1065&height=90&section=footer" alt="Footer Banner" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vyZenS/vyZenS/output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vyZenS/vyZenS/output/pacman-contribution-graph.svg" />
+    <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/vyZenS/vyZenS/output/pacman-contribution-graph-dark.svg" />
+  </picture>
 </p>
