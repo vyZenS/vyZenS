@@ -38,9 +38,9 @@ Estudiante de **Ingeniería en Informática Empresarial** en la **Universidad de
       <p><sub><code>TypeScript</code> · <code>Backend</code> · <code>Pull Requests & Code Review</code></sub></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/vyZenS/reserva-salas">Sistema de Reserva de Salas</a></h3>
-      <p>Dashboard web interactivo para gestionar y reservar salas de estudio en la UTalca, con vistas mes/semana/día, validaciones y modo oscuro. <a href="https://vyzens.github.io/reserva-salas/">Ver demo</a>.</p>
-      <p><sub><code>JavaScript</code> · <code>HTML5</code> · <code>CSS3</code> · <code>GitHub Pages</code></sub></p>
+      <h3><a href="https://github.com/vyZenS/reserva-salas-fullstack">Sistema de Reserva de Salas (Full-Stack)</a></h3>
+      <p>Plataforma colaborativa de gestión de salas y laboratorios con roles, triggers MySQL, recordatorios automáticos, reportes PDF e integración con Google Calendar y Outlook. <a href="https://vyzens.github.io/reserva-salas/">Demo UI</a>.</p>
+      <p><sub><code>React</code> · <code>Node.js</code> · <code>Express</code> · <code>MySQL</code> · <code>Docker</code></sub></p>
     </td>
   </tr>
   <tr>
