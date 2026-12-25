@@ -63,9 +63,9 @@ Estudiante de **Ingeniería en Informática Empresarial** en la **Universidad de
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,py,html,css,git,github,vscode&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,py,html,css,git,github,vscode&theme=light" />
-    <img src="https://skillicons.dev/icons?i=ts,js,py,html,css,git,github,vscode&theme=dark" alt="Core Tech Stack" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Chtml%2Ccss%2Cgit%2Cgithub%2Cvscode&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Chtml%2Ccss%2Cgit%2Cgithub%2Cvscode&theme=light" />
+    <img src="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Chtml%2Ccss%2Cgit%2Cgithub%2Cvscode&theme=dark" alt="Core Tech Stack" />
   </picture>
 </p>
 
@@ -75,9 +75,9 @@ Estudiante de **Ingeniería en Informática Empresarial** en la **Universidad de
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,react,django&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,react,django&theme=light" />
-    <img src="https://skillicons.dev/icons?i=nodejs,react,django&theme=dark" alt="Familiar Tech Stack" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs%2Creact%2Cdjango&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs%2Creact%2Cdjango&theme=light" />
+    <img src="https://skillicons.dev/icons?i=nodejs%2Creact%2Cdjango&theme=dark" alt="Familiar Tech Stack" />
   </picture>
 </p>
 
