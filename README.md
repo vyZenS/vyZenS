@@ -85,9 +85,9 @@ Estudiante de **Ingeniería en Informática Empresarial** en la **Universidad de
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=vyZenS&bg_color=0D1117&color=F5D0FE&line=C084FC&point=EC4899&area=true&area_color=9333EA&hide_border=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=vyZenS&bg_color=FFFFFF&color=581C87&line=9333EA&point=EC4899&area=true&area_color=F3E8FF&hide_border=true" />
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=vyZenS&bg_color=0D1117&color=F5D0FE&line=C084FC&point=EC4899&area=true&area_color=9333EA&hide_border=true" alt="Vicente Activity Graph" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=vyZenS&hide_border=true&background=0D1117&ring=EC4899&fire=E879F9&currStreakNum=FFFFFF&sideNums=F5D0FE&currStreakLabel=E879F9&sideLabels=C084FC&dates=A78BFA&stroke=2E1065&timezone=Europe/Madrid" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=vyZenS&hide_border=true&background=FFFFFF&ring=9333EA&fire=EC4899&currStreakNum=1F2328&sideNums=581C87&currStreakLabel=9333EA&sideLabels=7E22CE&dates=6B21A8&stroke=E9D5FF&timezone=Europe/Madrid" />
+    <img src="https://streak-stats.demolab.com?user=vyZenS&hide_border=true&background=0D1117&ring=EC4899&fire=E879F9&currStreakNum=FFFFFF&sideNums=F5D0FE&currStreakLabel=E879F9&sideLabels=C084FC&dates=A78BFA&stroke=2E1065&timezone=Europe/Madrid" alt="GitHub Streak" />
   </picture>
 </p>
 
