@@ -18,17 +18,17 @@
 
 ---
 
-## 👋 Sobre mí
+## Sobre mí
 
 Estudiante de **Ingeniería en Informática Empresarial** en la **Universidad de Talca** (Chile), actualmente realizando un intercambio académico en la **Universidad de Málaga (UMA, España)** donde profundizo en **Plataformas Cloud, Machine Learning, Sistemas de IA y Gestión de Proyectos de Software**.
 
-| 🎯 Enfoque actual | 🎓 Rol académico |
+| Enfoque actual | Rol académico |
 | :--- | :--- |
 | Desarrollo web con **TypeScript / JavaScript**, bases de datos **SQL / PostgreSQL** y **Machine Learning** con **Python** y **NumPy**. | Ayudante en **Interfaces de Usuario** y **Administración** en la Universidad de Talca. |
 
 ---
 
-## 🚀 Proyectos destacados
+## Proyectos destacados
 
 <table>
   <tr>
@@ -59,7 +59,7 @@ Estudiante de **Ingeniería en Informática Empresarial** en la **Universidad de
 
 ---
 
-## 🛠️ Stack tecnológico
+## Stack tecnológico
 
 <p align="center">
   <sub>Usados</sub><br /><br />
@@ -81,7 +81,7 @@ Estudiante de **Ingeniería en Informática Empresarial** en la **Universidad de
 
 ---
 
-## 📊 Actividad
+## Actividad
 
 <p align="center">
   <picture>
