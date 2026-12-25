@@ -48,7 +48,7 @@ Senior **Business Computer Engineering** student at **Universidad de Talca** (Ch
 ### Activity
 
 <p align="center">
-  <img width="100%" src="./assets/stats-dark.svg" alt="GitHub Overview & Primary Languages" />
+  <img width="100%" src="https://raw.githubusercontent.com/vyZenS/vyZenS/output/stats-dark.svg" alt="GitHub Activity & Top Languages" />
 </p>
 
 <p align="center">

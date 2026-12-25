@@ -1,4 +1,4 @@
-name: Generate Galaga Contribution Graph
+name: Generate Galaga & Live Stats
 
 on:
   schedule:
@@ -25,11 +25,15 @@ jobs:
           github_user_name: ${{ github.repository_owner }}
           games: "galaga"
 
-      - name: Recolor Galaga contribution blocks to purple/pink palette
+      - name: Recolor Galaga & generate live GitHub stats SVG
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USER: ${{ github.repository_owner }}
         run: |
           python3 - << 'EOF'
-          import pathlib, re
+          import json, os, pathlib, re, urllib.request
 
+          # 1. Recolor Galaga contribution blocks to purple/pink palette
           dark_map = {
               "#0e4429": "#3b0764",
               "#006d32": "#7e22ce",
@@ -48,6 +52,109 @@ jobs:
                   for old, new in dark_map.items():
                       svg = re.sub(re.escape(old), new, svg, flags=re.IGNORECASE)
                   p.write_text(svg, encoding="utf-8")
+
+          # 2. Fetch live exact stats via GitHub GraphQL API
+          user = os.environ["GITHUB_USER"]
+          token = os.environ["GITHUB_TOKEN"]
+          query = """
+          query($login: String!) {
+            user(login: $login) {
+              contributionsCollection {
+                contributionCalendar {
+                  totalContributions
+                }
+              }
+              repositories(privacy: PUBLIC, isFork: false, first: 100) {
+                totalCount
+                nodes {
+                  languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
+                    edges {
+                      size
+                      node { name }
+                    }
+                  }
+                }
+              }
+              pullRequests {
+                totalCount
+              }
+            }
+          }
+          """
+          req = urllib.request.Request(
+              "https://api.github.com/graphql",
+              data=json.dumps({"query": query, "variables": {"login": user}}).encode("utf-8"),
+              headers={
+                  "Authorization": f"Bearer {token}",
+                  "Content-Type": "application/json",
+                  "User-Agent": "vyZenS-profile-stats",
+              },
+          )
+          with urllib.request.urlopen(req, timeout=20) as resp:
+              data = json.loads(resp.read().decode("utf-8"))["data"]["user"]
+
+          total_contribs = data["contributionsCollection"]["contributionCalendar"]["totalContributions"]
+          public_repos = data["repositories"]["totalCount"]
+          total_prs = data["pullRequests"]["totalCount"]
+
+          # Aggregate top languages (excluding HTML/CSS noise if needed, or showing real top 4)
+          lang_sizes = {}
+          for repo in data["repositories"]["nodes"]:
+              for edge in repo["languages"]["edges"]:
+                  lname = edge["node"]["name"]
+                  lang_sizes[lname] = lang_sizes.get(lname, 0) + edge["size"]
+
+          top_langs = sorted(lang_sizes.items(), key=lambda x: x[1], reverse=True)[:4]
+          total_bytes = sum(sz for _, sz in top_langs) or 1
+
+          palette = ["#A855F7", "#EC4899", "#6366F1", "#38BDF8"]
+          bar_x = 452
+          bar_w = 366
+          bar_rects = []
+          legend_items = []
+          curr_x = bar_x
+          leg_x = 452
+
+          for i, (lname, sz) in enumerate(top_langs):
+              pct = sz / total_bytes
+              seg_w = round(bar_w * pct, 1) if i < len(top_langs) - 1 else round((bar_x + bar_w) - curr_x, 1)
+              color = palette[i % len(palette)]
+              bar_rects.append(f'<rect x="{curr_x}" y="46" width="{seg_w}" height="10" fill="{color}" />')
+              curr_x = round(curr_x + seg_w, 1)
+
+              pct_label = f"{round(pct * 100)}%"
+              legend_items.append(
+                  f'<circle cx="{leg_x + 4}" cy="82" r="4" fill="{color}" />'
+                  f'<text x="{leg_x + 14}" y="86" fill="#C9D1D9" font-size="11.5" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', Helvetica, Arial, sans-serif">{lname} {pct_label}</text>'
+              )
+              leg_x += 92
+
+          stats_svg = f"""<svg width="840" height="114" viewBox="0 0 840 114" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="0.5" y="0.5" width="408" height="113" rx="12" fill="#0F1219" stroke="#30363D" />
+            <text x="20" y="28" fill="#C084FC" font-size="11.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" letter-spacing="0.8">GITHUB ACTIVITY (LIVE)</text>
+
+            <text x="20" y="68" fill="#FFFFFF" font-size="26" font-weight="700" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">{total_contribs}</text>
+            <text x="20" y="88" fill="#8B949E" font-size="12" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Contributions (1y)</text>
+
+            <text x="166" y="68" fill="#F472B6" font-size="26" font-weight="700" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">{public_repos}</text>
+            <text x="166" y="88" fill="#8B949E" font-size="12" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Public Repos</text>
+
+            <text x="292" y="68" fill="#C084FC" font-size="26" font-weight="700" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">{total_prs}</text>
+            <text x="292" y="88" fill="#8B949E" font-size="12" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Pull Requests</text>
+
+            <rect x="431.5" y="0.5" width="408" height="113" rx="12" fill="#0F1219" stroke="#30363D" />
+            <text x="452" y="28" fill="#F472B6" font-size="11.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" letter-spacing="0.8">TOP LANGUAGES</text>
+
+            <clipPath id="barClip"><rect x="452" y="46" width="366" height="10" rx="5" /></clipPath>
+            <g clip-path="url(#barClip)">
+              {''.join(bar_rects)}
+            </g>
+
+            {''.join(legend_items)}
+          </svg>"""
+
+          pathlib.Path("dist/stats-dark.svg").write_text(stats_svg, encoding="utf-8")
+          print(f"Generated live stats: contribs={total_contribs}, repos={public_repos}, prs={total_prs}, langs={top_langs}")
           EOF
 
       - name: Push SVGs to output branch

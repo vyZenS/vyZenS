@@ -1,62 +1,70 @@
-<svg width="840" height="92" viewBox="0 0 840 92" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="840" height="86" viewBox="0 0 840 86" fill="none" xmlns="http://www.w3.org/2000/svg">
   <style>
-    .pill { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px; font-weight: 700; }
-    .lbl { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 500; fill: #8B949E; }
+    .t { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 12px; font-weight: 600; fill: #E6EDF3; }
+    .lbl { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px; font-weight: 600; fill: #8B949E; }
   </style>
 
-  <!-- Row 1: Core stack pills (matching the clean HTML mockup pills) -->
-  <g transform="translate(0, 4)">
-    <rect x="0" y="0" width="54" height="32" rx="8" fill="#3178C6" stroke="#30363D" />
-    <text x="27" y="20" text-anchor="middle" fill="#FFFFFF" class="pill">TS</text>
+  <!-- Row 1: Core stack dark pills with subtle color dot -->
+  <g transform="translate(0, 2)">
+    <rect x="0.5" y="0.5" width="90" height="31" rx="8" fill="#131622" stroke="#30363D" />
+    <circle cx="14" cy="16" r="3.5" fill="#3178C6" />
+    <text x="24" y="20" class="t">TypeScript</text>
 
-    <rect x="64" y="0" width="54" height="32" rx="8" fill="#EAB308" stroke="#30363D" />
-    <text x="91" y="20" text-anchor="middle" fill="#111827" class="pill">JS</text>
+    <rect x="98.5" y="0.5" width="88" height="31" rx="8" fill="#131622" stroke="#30363D" />
+    <circle cx="112" cy="16" r="3.5" fill="#EAB308" />
+    <text x="122" y="20" class="t">JavaScript</text>
 
-    <rect x="128" y="0" width="66" height="32" rx="8" fill="#3776AB" stroke="#30363D" />
-    <text x="161" y="20" text-anchor="middle" fill="#FFFFFF" class="pill">Python</text>
+    <rect x="194.5" y="0.5" width="72" height="31" rx="8" fill="#131622" stroke="#30363D" />
+    <circle cx="208" cy="16" r="3.5" fill="#3B82F6" />
+    <text x="218" y="20" class="t">Python</text>
 
-    <rect x="204" y="0" width="58" height="32" rx="8" fill="#E34F26" stroke="#30363D" />
-    <text x="233" y="20" text-anchor="middle" fill="#FFFFFF" class="pill">HTML</text>
+    <rect x="274.5" y="0.5" width="94" height="31" rx="8" fill="#131622" stroke="#30363D" />
+    <circle cx="288" cy="16" r="3.5" fill="#60A5FA" />
+    <text x="298" y="20" class="t">PostgreSQL</text>
 
-    <rect x="272" y="0" width="52" height="32" rx="8" fill="#264DE4" stroke="#30363D" />
-    <text x="298" y="20" text-anchor="middle" fill="#FFFFFF" class="pill">CSS</text>
+    <rect x="376.5" y="0.5" width="72" height="31" rx="8" fill="#131622" stroke="#30363D" />
+    <circle cx="390" cy="16" r="3.5" fill="#38BDF8" />
+    <text x="400" y="20" class="t">MySQL</text>
 
-    <rect x="334" y="0" width="76" height="32" rx="8" fill="#336791" stroke="#30363D" />
-    <text x="372" y="20" text-anchor="middle" fill="#FFFFFF" class="pill">Postgres</text>
+    <rect x="456.5" y="0.5" width="76" height="31" rx="8" fill="#131622" stroke="#30363D" />
+    <circle cx="470" cy="16" r="3.5" fill="#22C55E" />
+    <text x="480" y="20" class="t">Node.js</text>
 
-    <rect x="420" y="0" width="64" height="32" rx="8" fill="#4479A1" stroke="#30363D" />
-    <text x="452" y="20" text-anchor="middle" fill="#FFFFFF" class="pill">MySQL</text>
+    <rect x="540.5" y="0.5" width="74" height="31" rx="8" fill="#131622" stroke="#30363D" />
+    <circle cx="554" cy="16" r="3.5" fill="#2496ED" />
+    <text x="564" y="20" class="t">Docker</text>
 
-    <rect x="494" y="0" width="66" height="32" rx="8" fill="#339933" stroke="#30363D" />
-    <text x="527" y="20" text-anchor="middle" fill="#FFFFFF" class="pill">Node.js</text>
+    <rect x="622.5" y="0.5" width="64" height="31" rx="8" fill="#131622" stroke="#30363D" />
+    <circle cx="636" cy="16" r="3.5" fill="#FACC15" />
+    <text x="646" y="20" class="t">Linux</text>
 
-    <rect x="570" y="0" width="68" height="32" rx="8" fill="#2496ED" stroke="#30363D" />
-    <text x="604" y="20" text-anchor="middle" fill="#FFFFFF" class="pill">Docker</text>
+    <rect x="694.5" y="0.5" width="84" height="31" rx="8" fill="#131622" stroke="#30363D" />
+    <circle cx="708" cy="16" r="3.5" fill="#F97316" />
+    <text x="718" y="20" class="t">HTML/CSS</text>
 
-    <rect x="648" y="0" width="60" height="32" rx="8" fill="#4B5563" stroke="#30363D" />
-    <text x="678" y="20" text-anchor="middle" fill="#FFFFFF" class="pill">Linux</text>
-
-    <rect x="718" y="0" width="50" height="32" rx="8" fill="#F05032" stroke="#30363D" />
-    <text x="743" y="20" text-anchor="middle" fill="#FFFFFF" class="pill">Git</text>
-
-    <rect x="778" y="0" width="62" height="32" rx="8" fill="#007ACC" stroke="#30363D" />
-    <text x="809" y="20" text-anchor="middle" fill="#FFFFFF" class="pill">VSCode</text>
+    <rect x="786.5" y="0.5" width="53" height="31" rx="8" fill="#131622" stroke="#30363D" />
+    <circle cx="800" cy="16" r="3.5" fill="#F05032" />
+    <text x="810" y="20" class="t">Git</text>
   </g>
 
-  <!-- Row 2: Exploring pills inline with clean label -->
-  <g transform="translate(0, 50)">
-    <text x="2" y="21" class="lbl">Exploring:</text>
+  <!-- Row 2: Exploring pills cleanly aligned -->
+  <g transform="translate(0, 46)">
+    <text x="2" y="20" class="lbl">EXPLORING</text>
 
-    <rect x="76" y="0" width="62" height="32" rx="8" fill="#0891B2" stroke="#30363D" />
-    <text x="107" y="20" text-anchor="middle" fill="#FFFFFF" class="pill">React</text>
+    <rect x="82.5" y="0.5" width="68" height="31" rx="8" fill="#131622" stroke="#30363D" />
+    <circle cx="96" cy="16" r="3.5" fill="#22D3EE" />
+    <text x="106" y="20" class="t">React</text>
 
-    <rect x="148" y="0" width="68" height="32" rx="8" fill="#092E20" stroke="#30363D" />
-    <text x="182" y="20" text-anchor="middle" fill="#FFFFFF" class="pill">Django</text>
+    <rect x="158.5" y="0.5" width="74" height="31" rx="8" fill="#131622" stroke="#30363D" />
+    <circle cx="172" cy="16" r="3.5" fill="#10B981" />
+    <text x="182" y="20" class="t">Django</text>
 
-    <rect x="226" y="0" width="56" height="32" rx="8" fill="#7C3AED" stroke="#30363D" />
-    <text x="254" y="20" text-anchor="middle" fill="#FFFFFF" class="pill">Vite</text>
+    <rect x="240.5" y="0.5" width="60" height="31" rx="8" fill="#131622" stroke="#30363D" />
+    <circle cx="254" cy="16" r="3.5" fill="#C084FC" />
+    <text x="264" y="20" class="t">Vite</text>
 
-    <rect x="292" y="0" width="56" height="32" rx="8" fill="#F59E0B" stroke="#30363D" />
-    <text x="320" y="20" text-anchor="middle" fill="#111827" class="pill">AWS</text>
+    <rect x="308.5" y="0.5" width="62" height="31" rx="8" fill="#131622" stroke="#30363D" />
+    <circle cx="322" cy="16" r="3.5" fill="#F59E0B" />
+    <text x="332" y="20" class="t">AWS</text>
   </g>
 </svg>
