@@ -7,10 +7,8 @@
 </p>
 
 <p align="center">
-  <a href="mailto:vduranm08@gmail.com">
-    <img src="https://img.shields.io/badge/vduranm08%40gmail.com-9333EA?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <img src="https://img.shields.io/badge/Chile_%E2%86%92_M%C3%A1laga_(UMA)-2E1065?style=for-the-badge&logo=googlemaps&logoColor=white" alt="UTalca to UMA" />
+  <a href="mailto:vduranm08@gmail.com"><img src="https://img.shields.io/badge/vduranm08%40gmail.com-9333EA?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/vicenteduranmo/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
 ---
