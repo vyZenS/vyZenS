@@ -24,7 +24,7 @@ Estudiante de **Ingeniería en Informática Empresarial** en la **Universidad de
 
 | Enfoque actual | Rol académico |
 | :--- | :--- |
-| Desarrollo web con **TypeScript / JavaScript**, bases de datos **SQL / PostgreSQL** y **Machine Learning** con **Python** y **NumPy**. | Ayudante en **Interfaces de Usuario** y **Administración** en la Universidad de Talca. |
+| Construcción de aplicaciones web, servicios backend/cloud y soluciones basadas en datos e IA con foco en el impacto empresarial. Abierto a prácticas profesionales y proyectos tecnológicos. | Ayudante en **Interfaces de Usuario** y **Administración** en la Universidad de Talca. |
 
 ---
 
