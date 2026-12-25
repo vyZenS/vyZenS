@@ -1,9 +1,9 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:2E1065,50:9333EA,100:EC4899&height=190&section=header&text=Vicente%20Dur%C3%A1n&fontColor=FFFFFF&fontSize=54&fontAlignY=42&animation=scaleIn&desc=Ing.%20en%20Inform%C3%A1tica%20Empresarial%20%C2%B7%20UTalca%20%E2%86%92%20UMA&descAlignY=66&descSize=17" alt="Vicente Durán Banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:2E1065,50:9333EA,100:EC4899&height=190&section=header&text=Vicente%20Dur%C3%A1n&fontColor=FFFFFF&fontSize=52&fontAlignY=42&animation=twinkling&desc=Ing.%20en%20Inform%C3%A1tica%20Empresarial%20%C2%B7%20UTalca%20%E2%86%92%20UMA&descAlignY=66&descSize=17" alt="Vicente Durán Banner" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=500&size=21&duration=3000&pause=1000&color=E879F9&center=true&vCenter=true&width=680&height=45&lines=Estudiante+de+Inform%C3%A1tica+Empresarial+%40+UTalca;Intercambio+Acad%C3%A9mico+%40+Universidad+de+M%C3%A1laga;TypeScript+%C2%B7+JavaScript+%C2%B7+Python+(ML)+%C2%B7+PostgreSQL;Ayudante+de+Interfaces+de+Usuario+%26+Administraci%C3%B3n" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=500&size=19&duration=3000&pause=1000&color=E879F9&center=true&vCenter=true&width=760&height=45&lines=Estudiante+de+Inform%C3%A1tica+Empresarial+%40+UTalca;Intercambio+Acad%C3%A9mico+%40+UMA+(Espa%C3%B1a);TypeScript+%C2%B7+JavaScript+%C2%B7+Python+%C2%B7+PostgreSQL;Ayudante+de+Interfaces+de+Usuario+%26+Administraci%C3%B3n" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -62,20 +62,20 @@ Estudiante de **Ingeniería en Informática Empresarial** en la **Universidad de
 ## 🛠️ Stack tecnológico
 
 <p align="center">
-  <sub>Principales</sub><br /><br />
+  <sub>Usados</sub><br /><br />
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Chtml%2Ccss%2Cpostgres%2Cgit%2Cgithub%2Cvscode&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Chtml%2Ccss%2Cpostgres%2Cgit%2Cgithub%2Cvscode&theme=light" />
-    <img src="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Chtml%2Ccss%2Cpostgres%2Cgit%2Cgithub%2Cvscode&theme=dark" alt="Core Tech Stack" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Chtml%2Ccss%2Cpostgres%2Cnodejs%2Creact%2Cdjango%2Cvite%2Cdocker%2Clinux%2Cgit%2Cgithub%2Cvscode&perline=8&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Chtml%2Ccss%2Cpostgres%2Cnodejs%2Creact%2Cdjango%2Cvite%2Cdocker%2Clinux%2Cgit%2Cgithub%2Cvscode&perline=8&theme=light" />
+    <img src="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Chtml%2Ccss%2Cpostgres%2Cnodejs%2Creact%2Cdjango%2Cvite%2Cdocker%2Clinux%2Cgit%2Cgithub%2Cvscode&perline=8&theme=dark" alt="Used Tech Stack" />
   </picture>
 </p>
 
 <p align="center">
   <sub>Explorando</sub><br /><br />
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs%2Creact%2Cdjango%2Cvite%2Cdocker%2Caws%2Clinux&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs%2Creact%2Cdjango%2Cvite%2Cdocker%2Caws%2Clinux&theme=light" />
-    <img src="https://skillicons.dev/icons?i=nodejs%2Creact%2Cdjango%2Cvite%2Cdocker%2Caws%2Clinux&theme=dark" alt="Exploring Tech Stack" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=aws&theme=light" />
+    <img src="https://skillicons.dev/icons?i=aws&theme=dark" alt="Exploring Tech Stack" />
   </picture>
 </p>
 
