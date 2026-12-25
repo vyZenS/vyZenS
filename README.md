@@ -38,7 +38,6 @@ Senior **Business Computer Engineering** student at **Universidad de Talca** (Ch
   <img src="https://img.shields.io/badge/HTML5-161B22?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-161B22?style=flat-square&logo=css&logoColor=A855F7" alt="CSS3" />
   <img src="https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub" />
 </p>
 
 <p>
@@ -46,7 +45,7 @@ Senior **Business Computer Engineering** student at **Universidad de Talca** (Ch
   <img src="https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Django-161B22?style=flat-square&logo=django&logoColor=44B78B" alt="Django" />
   <img src="https://img.shields.io/badge/Vite-161B22?style=flat-square&logo=vite&logoColor=C084FC" alt="Vite" />
-  <img src="https://img.shields.io/badge/AWS-161B22?style=flat-square&logo=amazonwebservices&logoColor=FF9900" alt="AWS" />
+  <img src="https://img.shields.io/badge/AWS-Cloud-161B22?style=flat-square&labelColor=2E1065" alt="AWS" />
 </p>
 
 ---
