@@ -64,18 +64,18 @@ Estudiante de **Ingeniería en Informática Empresarial** en la **Universidad de
 <p align="center">
   <sub>Usados</sub><br /><br />
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Chtml%2Ccss%2Cpostgres%2Cnodejs%2Creact%2Cdjango%2Cvite%2Cdocker%2Clinux%2Cgit%2Cgithub%2Cvscode&perline=8&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Chtml%2Ccss%2Cpostgres%2Cnodejs%2Creact%2Cdjango%2Cvite%2Cdocker%2Clinux%2Cgit%2Cgithub%2Cvscode&perline=8&theme=light" />
-    <img src="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Chtml%2Ccss%2Cpostgres%2Cnodejs%2Creact%2Cdjango%2Cvite%2Cdocker%2Clinux%2Cgit%2Cgithub%2Cvscode&perline=8&theme=dark" alt="Used Tech Stack" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Chtml%2Ccss%2Cpostgres%2Cnodejs%2Cdocker%2Clinux%2Cgit%2Cgithub%2Cvscode&perline=6&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Chtml%2Ccss%2Cpostgres%2Cnodejs%2Cdocker%2Clinux%2Cgit%2Cgithub%2Cvscode&perline=6&theme=light" />
+    <img src="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Chtml%2Ccss%2Cpostgres%2Cnodejs%2Cdocker%2Clinux%2Cgit%2Cgithub%2Cvscode&perline=6&theme=dark" alt="Used Tech Stack" />
   </picture>
 </p>
 
 <p align="center">
   <sub>Explorando</sub><br /><br />
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=aws&theme=light" />
-    <img src="https://skillicons.dev/icons?i=aws&theme=dark" alt="Exploring Tech Stack" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cdjango%2Cvite%2Caws&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react%2Cdjango%2Cvite%2Caws&theme=light" />
+    <img src="https://skillicons.dev/icons?i=react%2Cdjango%2Cvite%2Caws&theme=dark" alt="Exploring Tech Stack" />
   </picture>
 </p>
 
