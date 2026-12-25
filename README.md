@@ -10,9 +10,6 @@
   <a href="mailto:vduranm08@gmail.com">
     <img src="https://img.shields.io/badge/vduranm08%40gmail.com-9333EA?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://vyzens.github.io/reserva-salas/">
-    <img src="https://img.shields.io/badge/Demo_Reserva_Salas-DB2777?style=for-the-badge&logo=githubpages&logoColor=white" alt="Demo Reserva Salas" />
-  </a>
   <img src="https://img.shields.io/badge/Chile_%E2%86%92_M%C3%A1laga_(UMA)-2E1065?style=for-the-badge&logo=googlemaps&logoColor=white" alt="UTalca to UMA" />
 </p>
 
@@ -39,7 +36,7 @@ Estudiante de **Ingeniería en Informática Empresarial** en la **Universidad de
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/vyZenS/reserva-salas-fullstack">Sistema de Reserva de Salas (Full-Stack)</a></h3>
-      <p>Plataforma colaborativa de gestión de salas y laboratorios con roles, triggers MySQL, recordatorios automáticos, reportes PDF e integración con Google Calendar y Outlook. <a href="https://vyzens.github.io/reserva-salas/">Demo UI</a>.</p>
+      <p>Plataforma colaborativa de gestión de salas y laboratorios con roles, triggers MySQL, recordatorios automáticos, reportes PDF e integración con Google Calendar y Outlook.</p>
       <p><sub><code>React</code> · <code>Node.js</code> · <code>Express</code> · <code>MySQL</code> · <code>Docker</code></sub></p>
     </td>
   </tr>
