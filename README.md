@@ -50,9 +50,9 @@ Estudiante de **Ingeniería en Informática Empresarial** en la **Universidad de
       <p><sub><code>Ingeniería de Software</code> · <code>SQL / PostgreSQL</code> · <code>Negocio</code></sub></p>
     </td>
     <td width="50%" valign="top">
-      <h3>Machine Learning & Cloud (UMA)</h3>
-      <p>Desarrollo de modelos y prácticas académicas en <b>Python</b> y <b>NumPy</b> junto con arquitectura de aplicaciones en la nube durante mi intercambio en España.</p>
-      <p><sub><code>Python</code> · <code>NumPy</code> · <code>Machine Learning</code> · <code>Cloud</code></sub></p>
+      <h3><a href="https://github.com/vyZenS/service-desk-itsm">Service Desk ITSM</a></h3>
+      <p>Plataforma web de gestión de servicios TI (ITIL) con tickets, SLAs, inventario de activos, base de conocimiento, chat y panel de métricas por rol. Lista para ejecutar con Docker.</p>
+      <p><sub><code>Python</code> · <code>Django</code> · <code>MariaDB</code> · <code>Docker</code></sub></p>
     </td>
   </tr>
 </table>
