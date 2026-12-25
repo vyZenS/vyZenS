@@ -13,11 +13,25 @@ Senior **Business Computer Engineering** student at **Universidad de Talca** (Ch
 
 ### Projects
 
-<p align="center">
-  <a href="https://github.com/germantes/coordia"><img width="32%" src="./assets/card-coordia.svg" alt="Coordia" /></a>&nbsp;
-  <a href="https://github.com/vyZenS/reserva-salas-fullstack"><img width="32%" src="./assets/card-rooms.svg" alt="Room Booking System" /></a>&nbsp;
-  <a href="https://github.com/vyZenS/service-desk-itsm"><img width="32%" src="./assets/card-servicedesk.svg" alt="Service Desk ITSM" /></a>
-</p>
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <b><a href="https://github.com/germantes/coordia">Coordia</a></b><br />
+      <sub>UMA collaborative platform — backend admin, authorization, notifications &amp; retryable delivery logs.</sub><br /><br />
+      <sub><code>TypeScript</code> · <code>Backend</code></sub>
+    </td>
+    <td width="33%" valign="top">
+      <b><a href="https://github.com/vyZenS/reserva-salas-fullstack">Room Booking System</a></b><br />
+      <sub>Full-stack room &amp; lab booking with roles, MySQL triggers, cron reminders, PDFs &amp; Google/Outlook sync.</sub><br /><br />
+      <sub><code>React</code> · <code>Node.js</code> · <code>MySQL</code> · <code>Docker</code></sub>
+    </td>
+    <td width="33%" valign="top">
+      <b><a href="https://github.com/vyZenS/service-desk-itsm">Service Desk ITSM</a></b><br />
+      <sub>ITIL-inspired service desk with tickets, SLAs, IT asset lifecycle, knowledge base, chat &amp; agent metrics.</sub><br /><br />
+      <sub><code>Python</code> · <code>Django</code> · <code>MariaDB</code> · <code>Docker</code></sub>
+    </td>
+  </tr>
+</table>
 
 <sub>Also developed a custom management software solution for <b>Pintados S.A.</b> (private / university-industry project).</sub>
 
@@ -25,21 +39,8 @@ Senior **Business Computer Engineering** student at **Universidad de Talca** (Ch
 
 ### Tech Stack
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Chtml%2Ccss%2Cpostgres%2Cmysql%2Cnodejs%2Cdocker%2Clinux%2Cgit%2Cvscode&perline=12&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Chtml%2Ccss%2Cpostgres%2Cmysql%2Cnodejs%2Cdocker%2Clinux%2Cgit%2Cvscode&perline=12&theme=light" />
-    <img width="100%" src="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Chtml%2Ccss%2Cpostgres%2Cmysql%2Cnodejs%2Cdocker%2Clinux%2Cgit%2Cvscode&perline=12&theme=dark" alt="Core Tech Stack" />
-  </picture>
-</p>
-
-<p align="center">
-  <sub>Exploring</sub><br />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cdjango%2Cvite%2Caws&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react%2Cdjango%2Cvite%2Caws&theme=light" />
-    <img src="https://skillicons.dev/icons?i=react%2Cdjango%2Cvite%2Caws&theme=dark" alt="Exploring Tech Stack" />
-  </picture>
+<p align="left">
+  <img width="100%" src="./assets/stack-dark.svg" alt="Tech Stack — Core & Exploring" />
 </p>
 
 ---
@@ -47,9 +48,17 @@ Senior **Business Computer Engineering** student at **Universidad de Talca** (Ch
 ### Activity
 
 <p align="center">
+  <img width="100%" src="./assets/stats-dark.svg" alt="GitHub Overview & Primary Languages" />
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vyZenS/vyZenS/output/galaga-contribution-graph-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vyZenS/vyZenS/output/galaga-contribution-graph.svg" />
     <img width="100%" alt="Galaga contribution graph" src="https://raw.githubusercontent.com/vyZenS/vyZenS/output/galaga-contribution-graph-dark.svg" />
   </picture>
+</p>
+
+<p align="center">
+  <img width="100%" src="./assets/footer-dark.svg" alt="Vicente Durán Morales — UTalca | UMA" />
 </p>

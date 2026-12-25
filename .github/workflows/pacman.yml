@@ -25,6 +25,31 @@ jobs:
           github_user_name: ${{ github.repository_owner }}
           games: "galaga"
 
+      - name: Recolor Galaga contribution blocks to purple/pink palette
+        run: |
+          python3 - << 'EOF'
+          import pathlib, re
+
+          dark_map = {
+              "#0e4429": "#3b0764",
+              "#006d32": "#7e22ce",
+              "#26a641": "#c026d3",
+              "#39d353": "#f472b6",
+              "#196127": "#581c87",
+              "#239a3b": "#a855f7",
+              "#7bc96f": "#e879f9",
+              "#c6e48b": "#f5d0fe",
+          }
+
+          for name in ["galaga-contribution-graph-dark.svg", "galaga-contribution-graph.svg"]:
+              p = pathlib.Path("dist") / name
+              if p.exists():
+                  svg = p.read_text(encoding="utf-8")
+                  for old, new in dark_map.items():
+                      svg = re.sub(re.escape(old), new, svg, flags=re.IGNORECASE)
+                  p.write_text(svg, encoding="utf-8")
+          EOF
+
       - name: Push SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
