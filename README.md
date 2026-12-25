@@ -7,7 +7,7 @@
   <a href="mailto:vi.duranmorales@gmail.com"><img src="https://img.shields.io/badge/vi.duranmorales%40gmail.com-7E22CE?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-Senior **Business Computer Engineering** student at **Universidad de Talca** (Chile), currently on academic exchange at **University of Málaga** (Spain) focusing on **Cloud Platforms, Machine Learning & AI Systems**. Teaching Assistant in **User Interfaces** and **Management**, building full-stack web apps and backend services with business impact.
+**Business Computer Engineering** student at **Universidad de Talca** (Chile), currently on academic exchange at **University of Málaga** (Spain) focusing on **Cloud Platforms, Machine Learning & AI Systems**. Teaching Assistant in **User Interfaces** and **Management**, building full-stack web apps and backend services with business impact.
 
 ---
 
