@@ -16,19 +16,19 @@ Senior **Business Computer Engineering** student at **Universidad de Talca** (Ch
 <table>
   <tr>
     <td width="33%" valign="top">
-      <b><a href="https://github.com/germantes/coordia">Coordia</a></b><br />
-      <sub>UMA collaborative platform — backend admin, authorization, notifications &amp; retryable delivery logs.</sub><br /><br />
-      <sub><code>TypeScript</code> · <code>Backend</code></sub>
+      <strong><a href="https://github.com/germantes/coordia">Coordia</a></strong><br /><br />
+      UMA collaborative platform — backend admin, authorization, notifications &amp; retryable delivery logs.<br /><br />
+      <code>TypeScript</code> · <code>Backend</code>
     </td>
     <td width="33%" valign="top">
-      <b><a href="https://github.com/vyZenS/reserva-salas-fullstack">Room Booking System</a></b><br />
-      <sub>Full-stack room &amp; lab booking with roles, MySQL triggers, cron reminders, PDFs &amp; Google/Outlook sync.</sub><br /><br />
-      <sub><code>React</code> · <code>Node.js</code> · <code>MySQL</code> · <code>Docker</code></sub>
+      <strong><a href="https://github.com/vyZenS/reserva-salas-fullstack">Room Booking System</a></strong><br /><br />
+      Full-stack room &amp; lab booking with roles, MySQL triggers, cron reminders, PDFs &amp; Google/Outlook sync.<br /><br />
+      <code>React</code> · <code>Node.js</code> · <code>MySQL</code> · <code>Docker</code>
     </td>
     <td width="33%" valign="top">
-      <b><a href="https://github.com/vyZenS/service-desk-itsm">Service Desk ITSM</a></b><br />
-      <sub>ITIL-inspired service desk with tickets, SLAs, IT asset lifecycle, knowledge base, chat &amp; agent metrics.</sub><br /><br />
-      <sub><code>Python</code> · <code>Django</code> · <code>MariaDB</code> · <code>Docker</code></sub>
+      <strong><a href="https://github.com/vyZenS/service-desk-itsm">Service Desk ITSM</a></strong><br /><br />
+      ITIL-inspired service desk with tickets, SLAs, IT asset lifecycle, knowledge base, chat &amp; agent metrics.<br /><br />
+      <code>Python</code> · <code>Django</code> · <code>MariaDB</code> · <code>Docker</code>
     </td>
   </tr>
 </table>
