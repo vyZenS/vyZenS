@@ -1,72 +1,48 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:2E1065,50:9333EA,100:EC4899&height=190&section=header&text=Vicente%20Dur%C3%A1n&fontColor=FFFFFF&fontSize=52&fontAlignY=42&animation=twinkling&desc=Ing.%20en%20Inform%C3%A1tica%20Empresarial%20%C2%B7%20UTalca%20%E2%86%92%20UMA&descAlignY=66&descSize=17" alt="Vicente Durán Banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1E1B4B,35:7E22CE,70:C026D3,100:EC4899&height=210&section=header&text=Vicente%20Dur%C3%A1n&fontColor=FFFFFF&fontSize=56&fontAlignY=38&animation=fadeIn&desc=Business%20Computer%20Engineering%20%C2%B7%20UTalca%20%7C%20UMA&descAlignY=58&descSize=17" alt="Vicente Durán Banner" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=500&size=19&duration=3000&pause=1000&color=E879F9&center=true&vCenter=true&width=760&height=45&lines=Estudiante+de+Inform%C3%A1tica+Empresarial+%40+UTalca;Intercambio+Acad%C3%A9mico+%40+UMA+(Espa%C3%B1a);TypeScript+%C2%B7+JavaScript+%C2%B7+Python+%C2%B7+PostgreSQL;Ayudante+de+Interfaces+de+Usuario+%26+Administraci%C3%B3n" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=500&size=24&duration=2800&pause=900&color=E879F9&center=true&vCenter=true&width=780&height=48&lines=Web+%26+Backend+Developer;Exchange+Student+%40+University+of+Malaga;TypeScript+%C2%B7+JavaScript+%C2%B7+Python+%C2%B7+SQL;UI+%26+Management+Teaching+Assistant" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <a href="mailto:vduranm08@gmail.com"><img src="https://img.shields.io/badge/vduranm08%40gmail.com-9333EA?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>&nbsp;
-  <a href="https://www.linkedin.com/in/vicenteduranmo/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:vduranm08@gmail.com"><img src="https://img.shields.io/badge/vduranm08%40gmail.com-7E22CE?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/vicenteduranmo/"><img src="https://img.shields.io/badge/LinkedIn-DB2777?style=for-the-badge" alt="LinkedIn" /></a>
 </p>
 
----
+<br />
 
-## Sobre mí
-
-Estudiante de **Ingeniería en Informática Empresarial** en la **Universidad de Talca** (Chile), actualmente realizando un intercambio académico en la **Universidad de Málaga (UMA, España)** donde profundizo en **Plataformas Cloud, Machine Learning, Sistemas de IA y Gestión de Proyectos de Software**.
-
-| Enfoque actual | Rol académico |
-| :--- | :--- |
-| Construcción de aplicaciones web, servicios backend/cloud y soluciones basadas en datos e IA con foco en el impacto empresarial. Abierto a prácticas profesionales y proyectos tecnológicos. | Ayudante en **Interfaces de Usuario** y **Administración** en la Universidad de Talca. |
+- Senior **Business Computer Engineering** student at **Universidad de Talca** (Chile), currently on academic exchange at **University of Málaga** (Spain) focusing on **Cloud Platforms, Machine Learning & AI Systems**.
+- **Teaching Assistant** for **User Interfaces** and **Management** at UTalca.
+- Building full-stack web apps, backend services, and data-driven solutions with business impact. Open to **internships** and **software engineering projects**.
 
 ---
 
-## Proyectos destacados
+## Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/germantes/coordia">Coordia (UMA)</a></h3>
-      <p>Plataforma colaborativa donde desarrollé módulos backend en <b>TypeScript</b>: gestión administrativa, autorización, distribución, notificaciones y registro de entregas con reintentos.</p>
-      <p><sub><code>TypeScript</code> · <code>Backend</code> · <code>Pull Requests & Code Review</code></sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/vyZenS/reserva-salas-fullstack">Sistema de Reserva de Salas (Full-Stack)</a></h3>
-      <p>Plataforma colaborativa de gestión de salas y laboratorios con roles, triggers MySQL, recordatorios automáticos, reportes PDF e integración con Google Calendar y Outlook.</p>
-      <p><sub><code>React</code> · <code>Node.js</code> · <code>Express</code> · <code>MySQL</code> · <code>Docker</code></sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Software de Gestión – Pintados S.A.</h3>
-      <p>Desarrollo de una solución de gestión a medida para una empresa real en contexto académico-empresarial, conectando análisis de negocio con implementación de software.</p>
-      <p><sub><code>Ingeniería de Software</code> · <code>SQL / PostgreSQL</code> · <code>Negocio</code></sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/vyZenS/service-desk-itsm">Service Desk ITSM</a></h3>
-      <p>Plataforma web de gestión de servicios TI (ITIL) con tickets, SLAs, inventario de activos, base de conocimiento, chat y panel de métricas por rol. Lista para ejecutar con Docker.</p>
-      <p><sub><code>Python</code> · <code>Django</code> · <code>MariaDB</code> · <code>Docker</code></sub></p>
-    </td>
-  </tr>
-</table>
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| [**Coordia**](https://github.com/germantes/coordia) | Collaborative UMA platform — implemented backend modules for admin management, authorization, distribution, notifications, and retryable delivery logs. | `TypeScript` · `Backend` |
+| [**Room Booking System**](https://github.com/vyZenS/reserva-salas-fullstack) | Full-stack university room booking platform with roles, MySQL overlap triggers, automated reminders, PDF reports, and Google/Outlook Calendar sync. | `React` · `Node.js` · `Express` · `MySQL` · `Docker` |
+| [**Service Desk ITSM**](https://github.com/vyZenS/service-desk-itsm) | ITIL-inspired service desk with tickets, SLAs, IT asset lifecycle management, knowledge base, ticket chat, and role-based metrics. | `Python` · `Django` · `MariaDB` · `Docker` |
+
+<sub>Also worked on a custom management software project for <b>Pintados S.A.</b> (private / university-industry engagement).</sub>
 
 ---
 
-## Stack tecnológico
+## Tech Stack
 
 <p align="center">
-  <sub>Usados</sub><br /><br />
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Chtml%2Ccss%2Cpostgres%2Cnodejs%2Cdocker%2Clinux%2Cgit%2Cgithub%2Cvscode&perline=6&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Chtml%2Ccss%2Cpostgres%2Cnodejs%2Cdocker%2Clinux%2Cgit%2Cgithub%2Cvscode&perline=6&theme=light" />
-    <img src="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Chtml%2Ccss%2Cpostgres%2Cnodejs%2Cdocker%2Clinux%2Cgit%2Cgithub%2Cvscode&perline=6&theme=dark" alt="Used Tech Stack" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Chtml%2Ccss%2Cpostgres%2Cnodejs%2Cdocker%2Clinux%2Cgit%2Cgithub%2Cvscode&perline=12&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Chtml%2Ccss%2Cpostgres%2Cnodejs%2Cdocker%2Clinux%2Cgit%2Cgithub%2Cvscode&perline=12&theme=light" />
+    <img width="100%" src="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Chtml%2Ccss%2Cpostgres%2Cnodejs%2Cdocker%2Clinux%2Cgit%2Cgithub%2Cvscode&perline=12&theme=dark" alt="Core Tech Stack" />
   </picture>
 </p>
 
 <p align="center">
-  <sub>Explorando</sub><br /><br />
+  <sub>Exploring</sub><br />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cdjango%2Cvite%2Caws&theme=dark" />
     <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react%2Cdjango%2Cvite%2Caws&theme=light" />
@@ -76,7 +52,7 @@ Estudiante de **Ingeniería en Informática Empresarial** en la **Universidad de
 
 ---
 
-## Actividad
+## Activity
 
 <p align="center">
   <picture>
@@ -90,6 +66,10 @@ Estudiante de **Ingeniería en Informática Empresarial** en la **Universidad de
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vyZenS/vyZenS/output/galaga-contribution-graph-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vyZenS/vyZenS/output/galaga-contribution-graph.svg" />
-    <img alt="Galaga contribution graph" src="https://raw.githubusercontent.com/vyZenS/vyZenS/output/galaga-contribution-graph-dark.svg" />
+    <img width="100%" alt="Galaga contribution graph" src="https://raw.githubusercontent.com/vyZenS/vyZenS/output/galaga-contribution-graph-dark.svg" />
   </picture>
+</p>
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EC4899,35:C026D3,70:7E22CE,100:1E1B4B&height=115&section=footer" alt="Footer Banner" />
 </p>
